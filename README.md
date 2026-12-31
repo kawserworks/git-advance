@@ -1,6 +1,7 @@
 
 # git-advance-practise
 
-##Change from feature/tryout-01 branch
+## Change from feature/tryout-01 branch
 
-##Change from feature/tryout-02 branch (from invited collaborator)
+## Change from feature/tryout-02 branch (from invited collaborator)
+## Change#2 from feature/tryout-02 branch
