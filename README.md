@@ -14,6 +14,7 @@
 
 ##forked repo (sync/PR/others)
 - change1 from feature/tryout-03 branch
-- change 2 from feature/tryout-04-FromForked
-- change2: from main (upstream/original)
-- change3: from forked > main
+- change2 from feature/tryout-04-FromForked
+- change3: from main (upstream/original)
+- change4: from forked > main
+- change5: from upstream > feature/tryout-05
